@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Học Tập | Văn Mai Khánh Hưng – 25002713</title>
+  <meta name="description" content="Hồ sơ bài tập học phần Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo – Văn Mai Khánh Hưng (MSSV: 25002713), K70 Khí tượng và Khí hậu học, Trường ĐH Khoa học Tự nhiên – ĐHQGHN." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@500;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+  <!-- ==================== STICKY TOP NAVIGATION ==================== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <div class="brand" onclick="navigateTo('home')" role="button" tabindex="0">
+        <div class="brand-mark">KH</div>
+        <div class="brand-text">
+          <strong>Văn Mai Khánh Hưng</strong>
+          <span>MSSV: 25002713 • K70 Khí tượng &amp; Khí hậu học</span>
+        </div>
+      </div>
+
+      <ul class="nav-links" id="main-nav-links">
+        <li>
+          <button class="nav-btn active" data-nav="home" onclick="navigateTo('home')">🏠 Giới thiệu</button>
+        </li>
+        <li class="nav-dropdown">
+          <button class="nav-btn" data-nav="projects" onclick="navigateTo('projects')">🗂️ Bài tập dự án (6 bài) ▾</button>
+          <div class="dropdown-menu" id="nav-projects-dropdown"></div>
+        </li>
+        <li>
+          <button class="nav-btn" data-nav="reflection" onclick="navigateTo('reflection')">📝 Tổng kết</button>
+        </li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="mobile-toggle" onclick="toggleMobileMenu()" aria-label="Mở menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== INTERACTIVE APP ROOT ==================== -->
+  <main id="app-main">
+
+    <!-- 1. TRANG GIỚI THIỆU (HOME) -->
+    <section id="view-home" class="view-section active">
+      <div class="hero-banner">
+        <div class="container hero-grid">
+          <div>
+            <div class="hero-eyebrow">
+              <span>TRƯỜNG ĐẠI HỌC KHOA HỌC TỰ NHIÊN – ĐHQGHN • KHOA KHÍ TƯỢNG THỦY VĂN &amp; HẢI DƯƠNG HỌC</span>
+            </div>
+            <h1 class="hero-title">
+              Hồ Sơ Học Tập Cá Nhân:<br />
+              <span class="highlight">Công Nghệ Số &amp; Ứng Dụng AI</span>
+            </h1>
+            <p class="hero-subtitle">
+              Xin chào! Mình là <strong>Văn Mai Khánh Hưng</strong>, sinh viên khóa K70 ngành Khí tượng và Khí hậu học. Website này là nơi mình tổng hợp lại toàn bộ 6 bài tập thực hành của môn <em>“Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo”</em> — từ những thao tác quản lý thư mục, tìm kiếm tài liệu chuyên ngành, viết prompt, làm việc nhóm trực tuyến cho đến sử dụng AI có trách nhiệm.
+            </p>
+            <div class="hero-meta-pills">
+              <div class="meta-pill"><strong>Lớp:</strong> K70 Khí tượng và Khí hậu học</div>
+              <div class="meta-pill"><strong>MSSV:</strong> 25002713</div>
+              <div class="meta-pill"><strong>Email:</strong> 25002713@vnu.edu.vn</div>
+            </div>
+            <div class="hero-cta-group">
+              <button class="btn-primary" onclick="navigateTo('projects')">Xem 6 bài tập đã thực hiện →</button>
+              <button class="btn-outline-light" onclick="navigateTo('reflection')">Đọc phần tổng kết cá nhân</button>
+            </div>
+          </div>
+
+          <aside class="profile-card" aria-label="Thông tin cá nhân">
+            <div class="avatar-frame">
+              <img src="assets/images/avatar_khanhhung.jpg" alt="Ảnh chân dung Văn Mai Khánh Hưng" />
+            </div>
+            <div class="profile-name">Văn Mai Khánh Hưng</div>
+            <div class="profile-id">MSSV: 25002713</div>
+            <div class="profile-details">
+              <div><span class="lbl">Ngành học:</span><strong>Khí tượng &amp; Khí hậu học</strong></div>
+              <div><span class="lbl">Khóa / Trường:</span><strong>K70 • ĐH KHTN (ĐHQGHN)</strong></div>
+              <div><span class="lbl">Học phần:</span><strong>Nhập môn CNS &amp; AI</strong></div>
+              <div><span class="lbl">Liên hệ:</span><strong>25002713@vnu.edu.vn</strong></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <!-- Key Quantitative Highlights -->
+      <div class="container stats-strip">
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-icon">📂</div>
+            <div>
+              <div class="stat-num">06 Bài tập</div>
+              <div class="stat-label">Hoàn thành đầy đủ báo cáo &amp; minh chứng thực hành</div>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon">🌪️</div>
+            <div>
+              <div class="stat-num">14 Tài liệu</div>
+              <div class="stat-label">Tra cứu &amp; đánh giá nguồn học thuật bão miền Trung</div>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon">🤖</div>
+            <div>
+              <div class="stat-num">09 Kịch bản</div>
+              <div class="stat-label">Thử nghiệm Prompt cho chủ đề dao động MJO</div>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon">🤝</div>
+            <div>
+              <div class="stat-num">05 Công cụ</div>
+              <div class="stat-label">Phối hợp nhóm: Trello, Docs, Drive, Discord, Zalo</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Personal Goals, Orientation & Portfolio Purpose -->
+      <div class="container section-block" style="padding-top:8px">
+        <div class="section-header">
+          <span class="section-tag">Giới thiệu bản thân</span>
+          <h2 class="section-title">Mục Tiêu Học Tập &amp; Định Hướng Của Mình</h2>
+          <p class="section-desc">Xây dựng thói quen làm việc ngăn nắp với dữ liệu số và biết cách khai thác AI hiệu quả, trung thực phục vụ việc học chuyên ngành Khí tượng.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="info-card">
+            <div class="info-card-icon">🎯</div>
+            <h3>Mục tiêu Học tập</h3>
+            <p>Rèn luyện vững các kỹ năng số thiết thực ở bậc đại học: tổ chức tệp tin khoa học trên máy tính, tìm kiếm bài báo quốc tế chính xác, viết câu lệnh (prompt) có cấu trúc rõ ràng và luôn kiểm chứng chéo thông tin thay vì phụ thuộc thụ động vào AI.</p>
+          </div>
+
+          <div class="info-card">
+            <div class="info-card-icon">🧭</div>
+            <h3>Sở thích &amp; Định hướng Cá nhân</h3>
+            <ul>
+              <li>Tìm hiểu các hiện tượng dao động khí quyển nhiệt đới (<strong>MJO, ENSO</strong>) và mô hình dự báo thời tiết số trị (<strong>WRF, ECMWF</strong>).</li>
+              <li>Khai thác ảnh vệ tinh khí tượng (<strong>Himawari-8/9, TRMM</strong>) theo dõi bão và mưa lớn ở Việt Nam.</li>
+              <li>Thiết kế các ấn phẩm trực quan giúp truyền đạt bản tin cảnh báo thời tiết dễ hiểu hơn cho mọi người.</li>
+            </ul>
+          </div>
+
+          <div class="info-card">
+            <div class="info-card-icon">📘</div>
+            <h3>Mục đích của Portfolio này</h3>
+            <p>Lưu trữ tập trung toàn bộ sản phẩm, hình ảnh chụp màn hình quá trình làm bài và 6 file báo cáo PDF gốc của mình trong suốt học kỳ; đồng thời giúp mình nhìn lại những điểm đã làm tốt và những kỹ năng cần tiếp tục trau dồi ở các năm học tới.</p>
+          </div>
+        </div>
+
+        <!-- Visual Showcase Gallery Strip -->
+        <div style="margin-bottom:14px">
+          <span class="section-tag" style="background:#fef3c7;color:#b45309">Hình ảnh nổi bật</span>
+          <h2 class="section-title" style="margin-bottom:4px">Một Số Sản Phẩm &amp; Minh Họa Tiêu Biểu</h2>
+          <p class="section-desc">Nhấp vào từng ảnh để phóng to xem chi tiết các sản phẩm và kết quả thực hành trong học kỳ.</p>
+        </div>
+        <div class="visual-mosaic-grid">
+          <div class="mosaic-card" onclick="openLightbox('assets/images/bai2_typhoon_central_vn.jpg', 'Chủ đề Bài 2: Mô phỏng vệ tinh bão & mưa lớn khu vực miền Trung Việt Nam')">
+            <img src="assets/images/bai2_typhoon_central_vn.jpg" alt="Minh họa vệ tinh bão miền Trung" />
+            <div class="mosaic-overlay">
+              <span class="mosaic-pill" style="background:#2dd4bf">Bài 02 • Khí tượng</span>
+              <strong>Xu hướng bão mạnh miền Trung &amp; 14 nguồn học thuật</strong>
+            </div>
+          </div>
+          <div class="mosaic-card" onclick="openLightbox('assets/images/bai5_img03_1281x728.jpg', 'Sản phẩm Bài 5: Minh họa Vector Nắng nóng đô thị tạo bằng DALL-E 3')">
+            <img src="assets/images/bai5_img03_1281x728.jpg" alt="Minh họa Nắng nóng đô thị" />
+            <div class="mosaic-overlay">
+              <span class="mosaic-pill" style="background:#fb7185;color:#fff">Bài 05 • Sáng tạo AI</span>
+              <strong>Minh họa Vector ứng phó thời tiết cực đoan đô thị</strong>
+            </div>
+          </div>
+          <div class="mosaic-card" onclick="openLightbox('assets/images/bai4_img01_649x434.jpg', 'Sản phẩm Bài 4: Bảng Kanban Trello quản lý dự án Đô thị thông minh')">
+            <img src="assets/images/bai4_img01_649x434.jpg" alt="Bảng Kanban Trello nhóm" />
+            <div class="mosaic-overlay">
+              <span class="mosaic-pill" style="background:#fbbf24">Bài 04 • Hợp tác nhóm</span>
+              <strong>Điều phối dự án nhóm trên Trello &amp; Google Drive</strong>
+            </div>
+          </div>
+          <div class="mosaic-card" onclick="openLightbox('assets/images/bai5_img04_1281x727.jpg', 'Sản phẩm Bài 5: Minh họa an toàn Dông sét & Ngập úng đô thị')">
+            <img src="assets/images/bai5_img04_1281x727.jpg" alt="Minh họa Dông sét Ngập úng" />
+            <div class="mosaic-overlay">
+              <span class="mosaic-pill" style="background:#38bdf8">Bài 05 • Infographic</span>
+              <strong>Cẩm nang an toàn Dông sét &amp; Ngập úng đô thị</strong>
+            </div>
+          </div>
+          <div class="mosaic-card" onclick="openLightbox('assets/images/bai3_img11_2040x1110.png', 'Thực nghiệm Bài 3: Giải thích Dao động Madden-Julian (MJO) bằng ẩn dụ trực quan')">
+            <img src="assets/images/bai3_img11_2040x1110.png" alt="Thực nghiệm Prompt MJO" />
+            <div class="mosaic-overlay">
+              <span class="mosaic-pill" style="background:#c4b5fd">Bài 03 • Prompt AI</span>
+              <strong>Thực nghiệm 9 kịch bản Prompt về dao động MJO</strong>
+            </div>
+          </div>
+          <div class="mosaic-card" onclick="openLightbox('assets/images/bai6_img01_1196x1615.png', 'Sản phẩm Bài 6: Infographic Sử dụng AI Có Trách nhiệm trong Học tập & Nghiên cứu')">
+            <img src="assets/images/bai6_img01_1196x1615.png" alt="Infographic AI có trách nhiệm" />
+            <div class="mosaic-overlay">
+              <span class="mosaic-pill" style="background:#6ee7b7">Bài 06 • Đạo đức AI</span>
+              <strong>Infographic 6 nguyên tắc sử dụng AI có trách nhiệm</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Preview 6 Projects right on Home -->
+        <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:16px;margin-bottom:26px">
+          <div>
+            <span class="section-tag">Danh mục bài tập</span>
+            <h2 class="section-title" style="margin-bottom:0">6 Bài Tập Thành Phần Trong Học Kỳ</h2>
+          </div>
+          <button class="btn-secondary" onclick="navigateTo('projects')">Xem trang tổng hợp dự án →</button>
+        </div>
+        <div class="projects-grid" id="home-projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- 2. TRANG DỰ ÁN (PROJECTS HUB - GRID 3x2) -->
+    <section id="view-projects" class="view-section">
+      <div class="detail-hero">
+        <div class="container">
+          <nav class="breadcrumb">
+            <button onclick="navigateTo('home')">Giới thiệu</button>
+            <span>/</span>
+            <span style="color:#fff;font-weight:700">Bài tập dự án</span>
+          </nav>
+          <h1 class="detail-title">Tổng Hợp 6 Bài Tập Thực Hành Môn Học</h1>
+          <p class="detail-subtitle">Mỗi bài tập đều được mình trình bày thống nhất gồm 3 phần: <strong>Mục tiêu bài tập → Quá trình thực hiện &amp; Phân tích → Sản phẩm cuối cùng &amp; File báo cáo đính kèm</strong>.</p>
+        </div>
+      </div>
+
+      <div class="container section-block">
+        <div class="projects-grid" id="hub-projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- 2B. TRANG CHI TIẾT TỪNG DỰ ÁN (BÀI 1 → BÀI 6) -->
+    <section id="view-project-detail" class="view-section">
+      <div id="project-detail-container"></div>
+    </section>
+
+    <!-- 3. TRANG TỔNG KẾT & ĐÁNH GIÁ BẢN THÂN (REFLECTION) -->
+    <section id="view-reflection" class="view-section">
+      <div class="detail-hero" style="background:linear-gradient(135deg, #0b192c, #1b4332);border-bottom-color:#10b981">
+        <div class="container">
+          <nav class="breadcrumb">
+            <button onclick="navigateTo('home')">Giới thiệu</button>
+            <span>/</span>
+            <span style="color:#fff;font-weight:700">Tổng kết cá nhân</span>
+          </nav>
+          <h1 class="detail-title">Tổng Kết Học Phần &amp; Nhìn Lại Bản Thân</h1>
+          <p class="detail-subtitle">Những trải nghiệm thực tế, khó khăn mình đã gặp khi thực hiện 6 bài tập và kế hoạch áp dụng các kỹ năng này vào việc học ngành Khí tượng thời gian tới.</p>
+        </div>
+      </div>
+
+      <div class="detail-body">
+        <div class="container">
+          <div id="reflection-content"></div>
+
+          <nav class="bottom-pager" aria-label="Điều hướng trang tổng kết">
+            <button class="pager-btn prev" onclick="navigateTo('bai-6')">
+              <span class="pager-dir">← Quay lại Bài 06</span>
+              <span class="pager-title">Sử dụng AI có trách nhiệm trong học tập</span>
+            </button>
+            <button class="btn-ghost" onclick="navigateTo('projects')" style="justify-content:center">⊞ Danh sách 6 bài tập</button>
+            <button class="pager-btn next" onclick="navigateTo('home')">
+              <span class="pager-dir">Về trang đầu →</span>
+              <span class="pager-title">Trang Giới thiệu</span>
+            </button>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-title">Văn Mai Khánh Hưng • Digital Portfolio</div>
+          <p style="font-size:13.5px;color:#94a3b8;line-height:1.7;margin-bottom:10px">
+            Sinh viên lớp <strong>K70 Khí tượng và Khí hậu học</strong> – Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Hà Nội (VNU-HUS).
+          </p>
+          <p style="font-size:13px;color:#cbd5e1">
+            <strong>MSSV:</strong> 25002713 &nbsp;|&nbsp; <strong>Email:</strong> <a href="mailto:25002713@vnu.edu.vn" style="color:#38bdf8">25002713@vnu.edu.vn</a>
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-title">Các trang chính</div>
+          <ul class="footer-links">
+            <li><button onclick="navigateTo('home')">Trang Giới thiệu</button></li>
+            <li><button onclick="navigateTo('projects')">Danh sách 6 Bài tập</button></li>
+            <li><button onclick="navigateTo('reflection')">Tổng kết &amp; Đánh giá bản thân</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-title">6 Bài tập thành phần</div>
+          <ul class="footer-links">
+            <li><button onclick="navigateTo('bai-1')">Bài 1: Quản lý tệp &amp; thư mục</button></li>
+            <li><button onclick="navigateTo('bai-2')">Bài 2: Tìm kiếm &amp; đánh giá thông tin học thuật</button></li>
+            <li><button onclick="navigateTo('bai-3')">Bài 3: Viết Prompt hiệu quả cho học tập</button></li>
+            <li><button onclick="navigateTo('bai-4')">Bài 4: Hợp tác trực tuyến dự án nhóm</button></li>
+            <li><button onclick="navigateTo('bai-5')">Bài 5: Sáng tạo nội dung số với AI</button></li>
+            <li><button onclick="navigateTo('bai-6')">Bài 6: Sử dụng AI có trách nhiệm</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Văn Mai Khánh Hưng (MSSV: 25002713) – Học phần Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo.</span>
+        <span>Khoa Khí tượng Thủy văn và Hải dương học • Trường ĐH Khoa học Tự nhiên – ĐHQGHN</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING LOOPING BACKGROUND MUSIC ==================== -->
+  <div class="bgm-player-pill" id="bgm-player-pill">
+    <button type="button" class="bgm-toggle-btn" id="bgm-toggle-btn" onclick="toggleBgmAudio()" aria-label="Bật hoặc tắt nhạc nền">▶</button>
+    <div class="bgm-info">
+      <strong id="bgm-track-title">🎵 Nhạc nền Portfolio</strong>
+      <span id="bgm-status-text">🔁 Tự động lặp lại</span>
+    </div>
+    <button type="button" class="bgm-upload-btn" onclick="document.getElementById('bgm-file-input').click()" title="Chọn bài hát MP3 khác từ máy">Đổi nhạc</button>
+    <input type="file" id="bgm-file-input" accept="audio/*" style="display:none" onchange="handleCustomBgmSelect(event)" />
+    <audio id="bgm-audio" src="assets/media/nhac_nen_portfolio.mp3" loop autoplay preload="auto"></audio>
+  </div>
+
+  <!-- ==================== IMAGE LIGHTBOX MODAL ==================== -->
+  <div class="modal-backdrop" id="lightbox-modal" onclick="if(event.target===this)closeLightbox()">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h4 id="lightbox-title">Hình ảnh minh họa trong bài</h4>
+        <button class="modal-close" onclick="closeLightbox()" aria-label="Đóng">✕</button>
+      </div>
+      <div class="modal-content-scroll">
+        <img id="lightbox-img" src="" alt="Phóng to hình ảnh" />
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== PDF PREVIEW MODAL ==================== -->
+  <div class="modal-backdrop" id="pdf-modal" onclick="if(event.target===this)closePdfModal()">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h4 id="pdf-modal-title">Xem báo cáo PDF</h4>
+        <div style="display:flex;gap:10px;align-items:center">
+          <a id="pdf-modal-download" href="#" download class="btn-primary" style="padding:6px 14px;font-size:12.5px;text-decoration:none">⬇️ Tải PDF</a>
+          <button class="modal-close" onclick="closePdfModal()" aria-label="Đóng">✕</button>
+        </div>
+      </div>
+      <iframe id="pdf-modal-frame" class="pdf-iframe" title="Trình xem báo cáo PDF"></iframe>
+    </div>
+  </div>
+
+  <script src="assets/js/portfolio-data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
